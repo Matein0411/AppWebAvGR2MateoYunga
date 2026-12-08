@@ -15,3 +15,5 @@ Desktop.ini
 /WebAppPoliMusicV2/ConnectionStrings.config
 
 /v3/WebAppPoliMusicV3/ConnectionStrings.config
+/WebServicePoliMusicV4/ConnectionStrings.config
+/BDD_PoliMusic.sql
